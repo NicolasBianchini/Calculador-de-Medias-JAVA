@@ -1,4 +1,4 @@
-# Calculador de Médias - Aula 06
+# Calculador de Médias
 
 ## Descrição
 Sistema simples em Java que calcula a média de um aluno a partir de duas notas e determina se ele foi aprovado ou reprovado.
